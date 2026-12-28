@@ -5,5 +5,5 @@ compatibility_date = "2026-12-27"
 [[d1_databases]]
 binding = "DB"
 database_name = "yookmods-db"
-database_id = "COLE_AQUI_O_DATABASE_ID"
+database_id = "bf88a55f-8688-4ba2-9709-7f8b22bc15d0"
 migrations_dir = "migrations"
